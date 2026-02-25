@@ -1,0 +1,198 @@
+React
+======
+
+-> JS Library
+-> used to build user Interface
+-> Jordan Walke
+
+
+Framework is like a set of tools, like inbuilt functions and structure
+Library is like one single tools
+
+- Before react DOM Manipulation was diractly modified by altering the whole DOM tree even for a small change.
+- But React craetes a Virtual DOM and does the job easily.
+- Is faster, easy performance, used to build Single Page Application
+
+-Used with Java, c#, Nodejs etc..for backend
+
+=> React is  based an Component Architured
+=> Virtual DOM => Create a copy of actual Dom tree and applies the user changes in the Virtual DOM
+instead of re-constructing the whole DOM tree
+
+Reconciliation => Comare the previous and new Virtul DOM tree changes and updates that particular change in the actual DOM
+
+Diffing Algorithm => Figure out the efficient way and the changes between the data/states.
+
+state means data
+props - Data passed between one Component to another (arguments/parameters)
+
+JSX - JavaScript + XML (or) HTML
+
+App.jsx is the root Component
+- this returns only one parent tag
+
+Fragment - <> </> => using fragment would reduce the creation of one element node in the DOM tree.
+
+Components
+==========
+
+-> components are the building blocks of an User Interface
+-> Reusable, once defined and can be used multiple times.
+-> More like javascript functions
+-> we use state in react => which is nothing but data
+
+------>Functional Component and Claass Component
+
+=====> Stateless component and Statefull Component
+
+------> in 2019 Hooks were introduced which helps to manage states.
+After this Functional component became widely used.
+
+state - stored component information
+
+1). local state
+2). global state
+
+
+functional component ta manage panna HOOK Come
+
+HOOK
+=====
+ex: useState()
+
+const [state, setState] = useState(initialValue)
+
+
+https://github.com/gitdagray/react_styling_components/blob/main/src/index.css
+
+https://github.com/Priyadharshini-Senkuttuvan/practiceEmc2create 
+
+
+Conditional rendering in react allows us to control which components are rendered based on certain conditions
+
+
+npm install styled-components
+
+
+
+npm install prop-types
+
+
+
+useEffect
+==========
+
+useEffect(()=>{
+
+},[])====callback function, dependency array
+
+eppa oru function a innoru function ku parmeter ra send pantrathu athu name call back function
+
+dependency array va poruthu data change arguments
+
+dependency array la ulla value change achuna callback function trigger agum
+
+
+
+==========
+
+useMemo  --- oru component ta rerender pannama avoid pannatrathuku usememo use aguthu
+
+oru function la ulla data eppa change agutho appa callback fnction use agum
+
+
+
+
+npm install react-icons
+
+
+
+Routing
+========
+
+npm i react-router-dom
+
+npm install bootstrap
+
+npm install react-bootstrap bootstrap
+
+
+
+json -server
+============
+
+npm i json-server
+
+npm i json-server -g  =====  global ah install pannanumna intha command entha rootla entha path la install aguthunu check panna 
+
+command prompt la 
+
+npm root -g  ==== entha roola la install aguthuu paka intha command
+
+json-server --watch db.json --port 5000
+
+
+running script disablenu error vantha powershell la adminitration la open  then command la 
+
+Get-ExecutionPolicy
+
+resticted nu vantha 
+
+Set-ExecutionPolicy RemoteSigned
+
+http://localhost:4000/products
+
+
+
+
+http://localhost:5000/products
+
+https://restcountries.com/#endpoints-all
+
+
+json-server --watch data.json --port 3000
+
+http://localhost:3000/bookdetails
+
+155260
+1930
+cybercrime.gov.in
+
+
+
+https://react-icons.github.io/react-icons/search/#q=add
+
+
+https://styled-components.com/docs/basics#installation
+
+https://react-bootstrap.netlify.app/docs/components/cards/
+
+
+https://fakestoreapi.com/docs#tag/Products/operation/getAllProducts
+
+https://fakestoreapi.com/products
+
+
+
+{
+  "bookdetails": [
+    {
+      "bookname": "Guruvayur",
+      "author": "guru",
+      "price": "12222",
+      "id": "f835"
+    },
+    {
+      "bookname": "Muruga kaviyam",
+      "author": "Murugar",
+      "price": "1200",
+      "id": "7af5"
+    },
+    {
+      "id": "5b95",
+      "bookname": "nature",
+      "author": "God",
+      "price": "3000"
+    }
+  ]
+}
